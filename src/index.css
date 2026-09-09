@@ -1,0 +1,168 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== BASE ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #0a0a0f;
+  color: #e2e8f0;
+  overflow-x: hidden;
+}
+
+.font-code {
+  font-family: "Fira Code", monospace;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #00d9ff, #7c3aed);
+  border-radius: 3px;
+}
+
+/* ===== GLASS CARD ===== */
+.glass-card {
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 217, 255, 0.12);
+  border-radius: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+.glass-card:hover {
+  border-color: rgba(0, 217, 255, 0.35);
+  box-shadow: 0 0 28px rgba(0, 217, 255, 0.08);
+  transform: translateY(-3px);
+}
+
+/* ===== GRADIENT TEXT ===== */
+.gradient-text {
+  background: linear-gradient(135deg, #00d9ff 0%, #7c3aed 50%, #f472b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-label {
+  font-family: "Fira Code", monospace;
+  font-size: 0.8rem;
+  color: #00d9ff;
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #f1f5f9;
+  margin-bottom: 4px;
+}
+
+.section-underline {
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(to right, #00d9ff, #7c3aed);
+  border-radius: 2px;
+  margin-top: 8px;
+  margin-bottom: 48px;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #00d9ff, #7c3aed);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: opacity 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+.btn-primary:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+  box-shadow: 0 0 24px rgba(0, 217, 255, 0.35);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background: transparent;
+  color: #00d9ff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: 1.5px solid rgba(0, 217, 255, 0.45);
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.25s, box-shadow 0.25s;
+}
+.btn-outline:hover {
+  background: rgba(0, 217, 255, 0.08);
+  box-shadow: 0 0 18px rgba(0, 217, 255, 0.2);
+}
+
+/* ===== PARTICLES ===== */
+#tsparticles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+/* ===== TIMELINE ===== */
+.timeline-wrap {
+  position: relative;
+  padding-left: 36px;
+}
+.timeline-wrap::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: linear-gradient(to bottom, #00d9ff, #7c3aed 80%, transparent);
+}
+.timeline-dot {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00d9ff, #7c3aed);
+  box-shadow: 0 0 8px rgba(0, 217, 255, 0.6);
+}
+
+/* ===== SKILL BADGES ===== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid;
+  transition: background 0.2s, border-color 0.2s;
+  cursor: default;
+}
