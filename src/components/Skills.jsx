@@ -9,9 +9,10 @@ const COLORS = {
   pink:   { bg:"rgba(244,114,182,0.08)", border:"rgba(244,114,182,0.28)", text:"#f9a8d4" },
   green:  { bg:"rgba(34,197,94,0.08)",   border:"rgba(34,197,94,0.28)",   text:"#86efac" },
   yellow: { bg:"rgba(234,179,8,0.08)",   border:"rgba(234,179,8,0.28)",   text:"#fde047" },
+  orange: { bg:"rgba(251,146,60,0.08)",  border:"rgba(251,146,60,0.28)",  text:"#fdba74" },
 };
 const DOTS = {
-  blue:"#38bdf8", cyan:"#00d9ff", purple:"#a78bfa", pink:"#f472b6", green:"#4ade80", yellow:"#facc15",
+  blue:"#38bdf8", cyan:"#00d9ff", purple:"#a78bfa", pink:"#f472b6", green:"#4ade80", yellow:"#facc15", orange:"#fb923c",
 };
 
 export default function Skills() {

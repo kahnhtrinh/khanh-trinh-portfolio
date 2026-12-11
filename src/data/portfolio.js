@@ -1,28 +1,43 @@
 ﻿export const personalInfo = {
   name: "Chau Nguyen Khanh Trinh",
-  title: "Intern Software Engineer",
+  title: "Game Builder Intern",
   titles: [
-    "Java Backend Developer",
-    "Fullstack Developer",
-    "Spring Boot Enthusiast",
+    "Unity Game Developer",
+    "Gameplay Programmer",
+    "Mobile Game Builder",
     "Software Engineering Student",
   ],
   summary:
-    "Motivated Software Engineering student with strong foundation in Java Core, OOP, Spring Boot, RESTful APIs, and SQL. Seeking a Java Backend or Fullstack Internship opportunity to improve technical skills, gain real-world experience, and contribute to professional software development. Capable of working across the stack with React and Node.js.",
+    "Game Development-focused Software Engineering student with hands-on experience building gameplay systems and mobile games in Unity (C#). Focused on gameplay programming, system design, and game feel, with playable projects including a mobile survivor-like game and an AR book application. Seeking a Game Builder Intern role to contribute to real products and grow under experienced developers.",
   phone: "(+84) 832 446 546",
   email: "khantrinh293@gmail.com",
   github: "https://github.com/kahnhtrinh",
   githubUsername: "kahnhtrinh",
   location: "Ho Chi Minh City, Vietnam",
   stats: [
-    { label: "Projects Completed", value: 2, suffix: "+" },
-    { label: "Months Backend Exp.", value: 3, suffix: "+" },
+    { label: "Projects Completed", value: 5, suffix: "+" },
+    { label: "Unity Games Built", value: 2, suffix: "" },
     { label: "Technologies Used", value: 10, suffix: "+" },
     { label: "GPA", value: 3.16, suffix: "/4.0", decimal: true },
   ],
 };
 
 export const skills = [
+  {
+    category: "Game Development",
+    color: "orange",
+    items: [
+      "C#", "Unity (2D/3D)", "Vuforia AR", "Input System", "Tilemap", "Splines",
+    ],
+  },
+  {
+    category: "Gameplay Systems",
+    color: "pink",
+    items: [
+      "Enemy AI (FSM)", "Upgrade & Evolution", "Game UI (HUD/Menu)",
+      "Save/Load", "Object Pooling", "Coroutines", "Animator", "NavMesh",
+    ],
+  },
   {
     category: "Backend & Messaging",
     color: "blue",
@@ -62,6 +77,60 @@ export const skills = [
 ];
 
 export const projects = [
+  {
+    id: 10,
+    title: "Thach Sanh: Night of the Chan Tinh",
+    subtitle: "Mobile Survivor-like Game",
+    type: "Game Project",
+    role: "Solo Developer",
+    period: "Dec. 2026",
+    description:
+      "A survivor-like mobile game based on a Vietnamese folk tale, with 2 handmade stages, 2 bosses, level-up upgrades, weapon evolutions and meta progression.",
+    highlights: [
+      "Boss AI built as an enum-based FSM with telegraphed attacks, 8 attack patterns and a half-HP enrage phase.",
+      "Enemy waves, level-up card drafts, weapon evolutions, permanent upgrades, daily missions and login rewards.",
+      "Mobile UX: floating joystick, haptics via Android JNI, object pooling; tested on a real Android device.",
+    ],
+    technologies: ["Unity 6", "C#", "Input System", "Tilemap", "Android"],
+    github: "https://github.com/kahnhtrinh/ThachSanh-Survivor",
+    color: "orange",
+  },
+  {
+    id: 11,
+    title: "The Odyssey",
+    subtitle: "AR Picture Book",
+    type: "Game Project",
+    role: "Unity Developer (Team, Group 6)",
+    period: "Jul. 2025 – Aug. 2025",
+    description:
+      "An augmented reality book: scanning each printed page plays an animated 3D space story on top of it.",
+    highlights: [
+      "Vuforia image tracking shows each scene and resets it when its page is found again.",
+      "Story beats chained from Animator states with coroutines; ships move along Splines and NavMesh.",
+      "Sounds and particles triggered by animation events; built and shipped as an Android app.",
+    ],
+    technologies: ["Unity 2022", "C#", "Vuforia", "Splines", "NavMesh", "Android"],
+    github: "https://github.com/kahnhtrinh/TheOdyssey-ARBook",
+    demo: "https://youtu.be/DpZ9PWBhm9I",
+    color: "pink",
+  },
+  {
+    id: 12,
+    title: "Bus Ticket Booking System",
+    subtitle: "C# Web Application",
+    type: "Team Project",
+    role: "Developer (Team of 2)",
+    period: "Sep. 2024 – Nov. 2024",
+    description:
+      "A C# ASP.NET MVC web app for booking bus tickets with customer, staff and admin areas.",
+    highlights: [
+      "Trip search and a double-decker seat map for choosing seats.",
+      "Management pages for routes, trips, buses, drivers and tickets.",
+    ],
+    technologies: ["C#", "ASP.NET MVC 5", "Razor", "Entity Framework"],
+    github: "https://github.com/quocthinhthan/BUS_.NET_MVC",
+    color: "blue",
+  },
   {
     id: 1,
     title: "NamViet WMS",

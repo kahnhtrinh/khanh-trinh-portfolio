@@ -1,9 +1,27 @@
 ﻿import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { FiGithub, FiExternalLink, FiServer, FiUser } from "react-icons/fi";
+import { FiGithub, FiExternalLink, FiServer, FiUser, FiPlayCircle } from "react-icons/fi";
 import { projects } from "../data/portfolio";
 
 const CFG = {
+  orange: {
+    gradientBg:  "radial-gradient(ellipse at top right, rgba(251,146,60,0.14) 0%, transparent 60%)",
+    border:      "rgba(251,146,60,0.22)",
+    borderHover: "rgba(251,146,60,0.5)",
+    tagBg:       "rgba(251,146,60,0.1)", tagBorder:"rgba(251,146,60,0.3)", tagText:"#fdba74",
+    techBg:      "rgba(251,146,60,0.09)",techBorder:"rgba(251,146,60,0.25)",techText:"#fdba74",
+    roleText:    "#fdba74",
+    dot:         "#fb923c",
+  },
+  pink: {
+    gradientBg:  "radial-gradient(ellipse at top right, rgba(244,114,182,0.13) 0%, transparent 60%)",
+    border:      "rgba(244,114,182,0.2)",
+    borderHover: "rgba(244,114,182,0.5)",
+    tagBg:       "rgba(244,114,182,0.1)", tagBorder:"rgba(244,114,182,0.3)", tagText:"#f9a8d4",
+    techBg:      "rgba(244,114,182,0.09)",techBorder:"rgba(244,114,182,0.25)",techText:"#f9a8d4",
+    roleText:    "#f9a8d4",
+    dot:         "#f472b6",
+  },
   blue: {
     gradientBg:  "radial-gradient(ellipse at top right, rgba(0,217,255,0.12) 0%, transparent 60%)",
     border:      "rgba(0,217,255,0.18)",
@@ -132,6 +150,19 @@ function ProjectCard({ project, delay, inView }) {
           >
             <FiGithub size={13}/> View on GitHub <FiExternalLink size={11}/>
           </a>
+          {project.demo && (
+            <a href={project.demo} target="_blank" rel="noreferrer"
+              style={{
+                display:"inline-flex", alignItems:"center", gap:6, marginLeft:18,
+                color:"#475569", fontSize:13, textDecoration:"none",
+                transition:"color 0.2s",
+              }}
+              onMouseEnter={e => e.currentTarget.style.color="#f472b6"}
+              onMouseLeave={e => e.currentTarget.style.color="#475569"}
+            >
+              <FiPlayCircle size={13}/> Watch Demo <FiExternalLink size={11}/>
+            </a>
+          )}
         </div>
       </div>
     </motion.div>
